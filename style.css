@@ -194,6 +194,12 @@ p {
 .sticky-note:nth-of-type(8) {
     background-color: #FFF0BD;
 }
+.sticky-note:nth-of-type(9) {
+    background-color: #bdffc9;
+}
+.sticky-note:nth-of-type(10) {
+    background-color: #ffbde8;
+}
 .plog-list {
     max-width: 810px;
     margin: 0 auto;
@@ -243,6 +249,12 @@ p {
 }
 .sticky-note:nth-child(8) {
     transform: rotate(2deg);
+}
+.sticky-note:nth-child(9) {
+    transform: rotate(-1deg);
+}
+.sticky-note:nth-child(10) {
+    transform: rotate(3deg);
 }
 footer {
     margin-top: 100px;
